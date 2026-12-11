@@ -1,0 +1,751 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Raleway',sans-serif;
+    background:#f2f2f2;
+}
+
+:root{
+    --primary:#c7a17a;
+    --dark:#312a26;
+    --brown:#96746b;
+    --light:#fff;
+    --black:#19100F;
+}
+
+header{
+    background:#fff;
+    padding:15px 0;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    color:var(--brown);
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--dark);
+    font-size:14px;
+}
+
+.banner{
+    height:600px;
+    background:url("images/banner-bg.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+}
+
+.banner-content{
+    width:85%;
+    margin:auto;
+}
+
+.banner h2{
+    font-family:'Oswald';
+    text-transform:uppercase;
+    font-size:60px;
+    color:var(--primary);
+}
+
+.banner p{
+    color:#fff;
+    margin:15px 0;
+}
+
+.banner a{
+    display:inline-block;
+    padding:12px 25px;
+    background:var(--dark);
+    color:#fff;
+    text-decoration:none;
+}
+
+/* ADS SECTION */
+
+.ads {
+    padding: 60px 0;
+    background: #f2f2f2;
+}
+
+.ads-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+}
+
+.ads-item {
+    width: 50%;
+    height: 400px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.ads-item1 {
+    background-image: url("images/ads-img1.jpg");
+}
+
+.ads-item2 {
+    background-image: url("images/ads-img2.jpg");
+}
+
+.ads-item h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 2px 2px 4px #312a26;
+    margin-bottom: 15px;
+}
+
+.ads-item a {
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* MERCHANDISE SECTION */
+
+.merchandise {
+    padding: 60px 0;
+    background: #f2f2f2;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #c7a17a;
+}
+
+.section-heading h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 35px;
+    text-transform: uppercase;
+    color: #312a26;
+    margin: 10px 0;
+}
+
+.section-heading hr {
+    width: 80px;
+    height: 3px;
+    background: #c7a17a;
+    border: none;
+    margin: auto;
+}
+
+/* PRODUCT GRID */
+
+.merch-container {
+    width: 85%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 20px;
+}
+
+/* PRODUCT CARDS */
+
+.merch-item {
+    text-align: left;
+}
+
+.merch-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.merch-item h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    color: #312a26;
+    margin-top: 12px;
+    text-transform: capitalize;
+}
+
+.stars {
+    color: #c7a17a;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.price {
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    color: #312a26;
+    font-weight: 700;
+}
+
+/* DISCOUNT SECTION */
+
+.discount {
+    width: 85%;
+    height: 350px;
+    margin: 40px auto 60px;
+
+    background-image: url("images/discount-img.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.discount-content span {
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #fff;
+}
+
+.discount-content h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 40px;
+    text-transform: uppercase;
+    color: #fff;
+    margin: 15px 0 25px;
+    text-shadow: 2px 2px 4px #312a26;
+}
+
+.discount-content a {
+    display: inline-block;
+    padding: 12px 30px;
+
+    background: #fff;
+    color: #312a26;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+/* MERCHANDISE SALE SECTION */
+
+.sale {
+    padding: 60px 0;
+    background: #f2f2f2;
+}
+
+/* SALE PRODUCT GRID */
+
+.sale-container {
+    width: 85%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* SALE PRODUCT CARDS */
+
+.sale-item {
+    text-align: left;
+}
+
+.sale-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.sale-item h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    color: #312a26;
+    margin-top: 12px;
+    text-transform: capitalize;
+}
+
+.sale-item .stars {
+    color: #c7a17a;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.sale-item .price {
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #312a26;
+}
+
+/* SECOND ADVERTISEMENT SECTION */
+
+.ads-second {
+    padding: 60px 0;
+    background: #f2f2f2;
+}
+
+/* ADVERTISEMENT GRID */
+
+.ads-second-container {
+    width: 85%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* ADVERTISEMENT CARDS */
+
+.ads-second-item {
+    height: 400px;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* ADVERTISEMENT BACKGROUND IMAGES */
+
+.ads-second1 {
+    background-image: url("images/ads-img3.jpg");
+}
+
+.ads-second2 {
+    background-image: url("images/ads-img4.jpg");
+}
+
+.ads-second3 {
+    background-image: url("images/ads-img5.jpg");
+}
+
+.ads-second4 {
+    background-image: url("images/ads-img6.jpg");
+}
+
+/* ADVERTISEMENT HEADINGS */
+
+.ads-second-item h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: #fff;
+    text-shadow: 2px 2px 4px #312a26;
+
+    margin-bottom: 15px;
+}
+
+/* READ MORE LINKS */
+
+.ads-second-item a {
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* RESERVATION SECTION */
+
+.reservation {
+    padding: 60px 0;
+    background: #f2f2f2;
+}
+
+/* RESERVATION CONTAINER */
+
+.reservation-container {
+    width: 85%;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+}
+
+/* TWO COLUMN LAYOUT */
+
+.reservation-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* LEFT AND RIGHT COLUMNS */
+
+.reservation-left,
+.reservation-right {
+    background: #f2f2f2;
+    padding: 30px;
+}
+
+/* FORM GROUPS */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #312a26;
+    margin-bottom: 8px;
+}
+
+/* INPUTS */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* TEXTAREA */
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* RESERVATION HEADINGS */
+
+.reservation-columns h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #312a26;
+    text-align: center;
+    margin: 25px 0;
+}
+
+/* RESERVATION TIME */
+
+.reservation-time {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.reservation-time h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    color: #312a26;
+    margin-bottom: 15px;
+}
+
+.reservation-time label {
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    color: #312a26;
+    margin-right: 15px;
+}
+
+.reservation-time input {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* PAYMENT */
+
+.payment-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.payment-heading h3 {
+    margin-bottom: 10px;
+}
+
+.payment-cards {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+.payment-heading p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #312a26;
+}
+
+/* AGREEMENT */
+
+.agreement {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.agreement input {
+    width: auto;
+}
+
+.agreement label {
+    margin-bottom: 0;
+}
+
+/* SUBMIT BUTTON */
+
+.reservation-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #c7a17a;
+    color: #312a26;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    cursor: pointer;
+}
+
+.reservation-btn:hover {
+    background: #96746b;
+    color: #fff;
+}
+
+/* FOOTER SECTION */
+
+.footer {
+    background-image: url("images/footer-img.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding-top: 50px;
+}
+
+/* FOOTER GRID */
+
+.footer-container {
+    width: 85%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+    padding-bottom: 50px;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-item h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-transform: uppercase;
+
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* FOOTER TEXT */
+
+.footer-item p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+/* OPENING HOURS */
+
+.opening-hours {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.opening-hours td {
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #fff;
+    padding: 4px 0;
+}
+
+.opening-hours td:last-child {
+    text-align: right;
+}
+
+/* LATEST POSTS */
+
+.footer-post {
+    margin-bottom: 15px;
+}
+
+.footer-post h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.footer-post p {
+    color: #c7a17a;
+    font-size: 12px;
+}
+
+/* CONTACT SEARCH */
+
+.footer-item .search-heading {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.footer-search {
+    display: flex;
+    width: 100%;
+}
+
+.footer-search input {
+    width: 70%;
+    padding: 10px;
+    border: none;
+    background: #fff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+}
+
+.footer-search button {
+    width: 30%;
+    padding: 10px 5px;
+
+    border: none;
+    background: #c7a17a;
+    color: #312a26;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+}
+
+/* OTHER LOCATIONS */
+
+.footer-location {
+    margin-bottom: 20px;
+}
+
+.footer-location h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    background: #19100F;
+    padding: 20px 0;
+}
+
+.footer-bottom-container {
+    width: 85%;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* FOOTER BRAND */
+
+.footer-bottom h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    color: #fff;
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.social-icons a {
+    display: inline-block;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.social-icons img:hover {
+    opacity: 0.7;
+}
+
